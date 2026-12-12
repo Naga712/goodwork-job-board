@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f9ff">
+  <meta name="description" content="Sign in or create your Goodwork account.">
+  <title>Sign in — Goodwork</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#18231f;--muted:#737c76;--blue:#3569d4;--blue-dark:#2449a5;--paper:#f6f9ff;--line:#e1e8f3;--serif:Georgia,'Times New Roman',serif}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;font-size:15px;-webkit-font-smoothing:antialiased}button,input{font:inherit}button,a{cursor:pointer}a{color:inherit;text-decoration:none}.wrap{max-width:1160px;margin:auto;padding:0 34px}
+    header{height:76px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:rgba(255,255,255,.9)}.nav{display:flex;align-items:center;justify-content:space-between;width:100%}.brand{display:flex;align-items:center;gap:10px;font-family:Manrope,sans-serif;font-size:20px;font-weight:800;letter-spacing:-.8px}.brand-mark{height:30px;width:30px;border-radius:10px;background:var(--blue);display:grid;place-items:center;color:white;font-size:16px}.nav-link{font-size:13px;font-weight:600;color:#526177}.nav-link:hover{color:var(--blue)}
+    main{min-height:calc(100vh - 140px);display:grid;place-items:center;padding:52px 20px}.auth-card{width:min(100%,440px);background:white;border:1px solid var(--line);border-radius:14px;padding:34px;box-shadow:0 10px 34px rgba(40,75,140,.07)}.eyebrow{font-size:10px;text-transform:uppercase;letter-spacing:1.8px;font-weight:700;color:var(--blue)}h1{font-family:Manrope,sans-serif;font-size:29px;letter-spacing:-1.3px;margin:9px 0 7px}.intro{font-size:13px;color:var(--muted);line-height:1.6;margin:0 0 24px}.mode-tabs{display:grid;grid-template-columns:1fr 1fr;background:#f1f5fc;padding:4px;border-radius:8px;gap:4px;margin-bottom:22px}.mode-tabs button{border:0;background:transparent;border-radius:6px;padding:9px;color:#657188;font-size:12px;font-weight:600}.mode-tabs button[aria-selected="true"]{background:white;color:var(--blue-dark);box-shadow:0 1px 4px rgba(25,45,80,.1)}.field{display:flex;flex-direction:column;gap:7px;margin:15px 0}.field label{font-size:12px;font-weight:600;color:#35423a}.field input{border:1px solid #dfe5ef;border-radius:7px;padding:12px;color:var(--ink);outline:none}.field input:focus{border-color:#83a1ed;box-shadow:0 0 0 3px rgba(53,105,212,.12)}.field input::placeholder{color:#a0a7b3}.password-row{display:flex;justify-content:space-between;align-items:center}.forgot{color:var(--blue);font-size:11px;font-weight:600;border:0;background:none;padding:0}.submit{width:100%;border:0;background:var(--blue);color:#fff;border-radius:8px;padding:13px;font-size:13px;font-weight:700;margin-top:7px}.submit:hover{background:var(--blue-dark)}.submit:disabled{opacity:.6;cursor:wait}.notice{display:none;padding:12px 13px;border-radius:8px;background:#edf3ff;color:#345ca8;font-size:12px;line-height:1.55;margin-top:15px}.notice.show{display:block}.signed-in{display:none;background:#f2f6ff;border:1px solid #dfe8fb;border-radius:9px;padding:16px;font-size:13px;line-height:1.6}.signed-in.show{display:block}.signed-in strong{display:block;margin-bottom:5px}.continue{display:inline-block;color:var(--blue);font-weight:700;margin-top:8px}.fine-print{font-size:11px;line-height:1.55;color:#8792a2;text-align:center;margin:18px 0 0}footer{border-top:1px solid var(--line);padding:22px 0;color:#8993a1;font-size:12px;background:white}.footer-inner{display:flex;justify-content:space-between}.footer-inner b{color:#5c6879;font-weight:600}
+    @media(max-width:520px){.wrap{padding:0 20px}.auth-card{padding:25px 21px}.footer-inner{gap:8px;flex-direction:column}main{padding:35px 16px}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap nav"><a class="brand" href="index.html"><span class="brand-mark">g.</span>goodwork</a><a class="nav-link" href="index.html">←&nbsp; Back to jobs</a></div></header>
+  <main>
+    <section class="auth-card" aria-labelledby="auth-title">
+      <div class="eyebrow">Your next step starts here</div>
+      <h1 id="auth-title">Welcome back.</h1>
+      <p class="intro" id="auth-intro">Sign in to your Goodwork account to continue.</p>
+      <div class="mode-tabs" role="tablist" aria-label="Account access"><button id="signin-tab" type="button" role="tab" aria-selected="true">Sign in</button><button id="signup-tab" type="button" role="tab" aria-selected="false">Create account</button></div>
+      <form id="auth-form">
+        <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+        <div class="field"><div class="password-row"><label for="password">Password</label><button class="forgot" id="forgot" type="button">Forgot password?</button></div><input id="password" name="password" type="password" autocomplete="current-password" minlength="8" required placeholder="At least 8 characters"></div>
+        <button class="submit" id="submit" type="submit">Sign in</button>
+      </form>
+      <div class="notice" id="notice" role="status"></div>
+      <div class="signed-in" id="signed-in" role="status"><strong>You’re signed in.</strong><span id="signed-email"></span><br><a class="continue" id="continue" href="index.html">Continue&nbsp; →</a></div>
+      <p class="fine-print">By continuing, you agree to use Goodwork respectfully. Your account helps us keep job posts trustworthy.</p>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© 2025 Goodwork. Work can be better.</span><span>Made for people, <b>by people.</b></span></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-client.js"></script>
+  <script>
+    const form=document.querySelector('#auth-form'),notice=document.querySelector('#notice'),submit=document.querySelector('#submit'),tabs=[document.querySelector('#signin-tab'),document.querySelector('#signup-tab')];
+    let mode='signin';
+    const next=new URLSearchParams(location.search).get('next');
+    const nextUrl=next==='post-job.html'?'post-job.html':'index.html';
+    const authRedirect=new URL('signin.html',location.href);if(nextUrl==='post-job.html')authRedirect.searchParams.set('next',nextUrl);
+    document.querySelector('#continue').href=nextUrl;
+    function showNotice(message){notice.textContent=message;notice.classList.add('show')}
+    function setMode(nextMode){mode=nextMode;const signup=mode==='signup';tabs[0].setAttribute('aria-selected',String(!signup));tabs[1].setAttribute('aria-selected',String(signup));document.querySelector('#auth-title').textContent=signup?'Create your account':'Welcome back.';document.querySelector('#auth-intro').textContent=signup?'Create a Goodwork account to post opportunities and manage your listings.':'Sign in to your Goodwork account to continue.';document.querySelector('#password').autocomplete=signup?'new-password':'current-password';document.querySelector('#forgot').hidden=signup;submit.textContent=signup?'Create account':'Sign in';notice.classList.remove('show')}
+    tabs[0].addEventListener('click',()=>setMode('signin'));tabs[1].addEventListener('click',()=>setMode('signup'));if(new URLSearchParams(location.search).get('mode')==='signup')setMode('signup');
+    form.addEventListener('submit',async event=>{event.preventDefault();if(!form.reportValidity())return;submit.disabled=true;submit.textContent=mode==='signup'?'Creating account…':'Signing in…';notice.classList.remove('show');const email=form.elements.email.value.trim(),password=form.elements.password.value;try{if(mode==='signup'){const{data,error}=await window.goodworkSupabase.auth.signUp({email,password,options:{emailRedirectTo:authRedirect.href}});if(error)throw error;if(data.session){location.href=nextUrl;return}showNotice('Check your email for a confirmation link. Once you confirm your address, return here and sign in.')}else{const{error}=await window.goodworkSupabase.auth.signInWithPassword({email,password});if(error)throw error;location.href=nextUrl;return}}catch(error){showNotice(error.message||'We couldn’t complete that request. Please try again.')}finally{submit.disabled=false;submit.textContent=mode==='signup'?'Create account':'Sign in'}});
+    document.querySelector('#forgot').addEventListener('click',async()=>{const email=form.elements.email.value.trim();if(!email){showNotice('Enter your email address first, then choose Forgot password?');return}try{const{error}=await window.goodworkSupabase.auth.resetPasswordForEmail(email,{redirectTo:authRedirect.href});if(error)throw error;showNotice('If an account exists for that email, a password reset link is on its way.')}catch(error){showNotice(error.message||'We couldn’t send a reset link. Please try again.')}});
+    window.goodworkSupabase.auth.getSession().then(({data})=>{if(data.session){form.hidden=true;document.querySelector('.mode-tabs').hidden=true;document.querySelector('#signed-in').classList.add('show');document.querySelector('#signed-email').textContent=data.session.user.email||''}});
+  </script>
+</body>
+</html>

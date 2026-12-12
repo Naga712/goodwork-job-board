@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f9ff">
+  <meta name="description" content="Share an opportunity with people looking for meaningful work.">
+  <title>Post a job — Goodwork</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#18231f;--muted:#737c76;--green:#3569d4;--green-dark:#2449a5;--paper:#f6f9ff;--line:#e1e8f3;--white:#fff;--serif:Georgia,'Times New Roman',serif}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;font-size:15px;-webkit-font-smoothing:antialiased}button,input,select,textarea{font:inherit}a{color:inherit;text-decoration:none}.wrap{max-width:1160px;margin:auto;padding:0 34px}
+    header{height:76px;display:flex;align-items:center;border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;width:100%}.brand{display:flex;align-items:center;gap:10px;font-family:Manrope,sans-serif;font-size:20px;font-weight:800;letter-spacing:-.8px}.brand-mark{height:30px;width:30px;border-radius:10px;background:var(--green);display:grid;place-items:center;color:white;font-size:16px}.nav-links{display:flex;gap:34px;color:#535e57;font-size:14px}.nav-links a:hover,.back:hover{color:var(--green)}.nav-right{font-size:14px;font-weight:600}.post-link{padding:11px 16px;border:1px solid #dce1db;border-radius:8px;background:#fff}
+    main{padding-bottom:70px}.intro{max-width:760px;padding:54px 0 30px}.back{color:var(--green);font-size:13px;font-weight:600}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:1.8px;font-weight:700;color:var(--green);margin-top:29px}.intro h1{font-family:Manrope,sans-serif;font-size:clamp(39px,5vw,57px);line-height:1.08;letter-spacing:-2.7px;margin:11px 0 13px}.intro p{max-width:590px;color:#69736d;line-height:1.7;font-size:16px;margin:0}.post-layout{display:grid;grid-template-columns:minmax(0,690px) minmax(215px,1fr);gap:40px;align-items:start}.form-card{padding:29px;background:white;border:1px solid var(--line);border-radius:12px}.form-section+.form-section{border-top:1px solid var(--line);margin-top:26px;padding-top:23px}.form-section h2{font-family:Manrope,sans-serif;font-size:17px;letter-spacing:-.45px;margin:0 0 4px}.section-hint{font-size:12px;color:var(--muted);margin:0 0 19px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:17px 15px}.field{display:flex;flex-direction:column;gap:7px;min-width:0}.field.full{grid-column:1/-1}.field label{font-size:12px;font-weight:600;color:#35423a}.required{color:var(--green)}.field input,.field select,.field textarea{border:1px solid #dfe5df;background:#fff;border-radius:7px;padding:11px 12px;color:var(--ink);font-size:13px;outline:none;width:100%;transition:border .15s,box-shadow .15s}.field input:focus,.field select:focus,.field textarea:focus{border-color:#83a1ed;box-shadow:0 0 0 3px rgba(53,105,212,.12)}.field input::placeholder,.field textarea::placeholder{color:#a0a7a1}.field textarea{min-height:138px;resize:vertical;line-height:1.55}.field small{font-size:11px;color:#89928b;line-height:1.45}.salary-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}.salary-fields input{min-width:0}.form-actions{display:flex;align-items:center;gap:14px;margin-top:24px}.submit-btn{border:0;background:var(--green);color:#fff;padding:13px 19px;border-radius:8px;font-weight:700;font-size:13px}.submit-btn:hover{background:var(--green-dark)}.terms{font-size:11px;color:#818b83;line-height:1.5}.notice{display:none;margin-top:18px;padding:14px 15px;border-radius:8px;background:#edf3ff;color:#345ca8;font-size:13px;line-height:1.55}.notice.show{display:block}.aside{padding:19px 0}.aside-card{border:1px solid var(--line);background:#f0f5ff;border-radius:10px;padding:21px}.aside-card h2{font-family:Manrope,sans-serif;font-size:16px;letter-spacing:-.4px;margin:0 0 12px}.aside-card ul{padding-left:17px;margin:0;color:#667168;font-size:12px;line-height:1.7}.aside-card li+li{margin-top:8px}.help{margin-top:15px;color:#7b857d;font-size:12px;line-height:1.6}.help a{color:var(--green);font-weight:600}footer{border-top:1px solid var(--line);padding:24px 0;color:#89918a;font-size:12px}.footer-inner{display:flex;justify-content:space-between}.footer-inner b{color:#5e6a61;font-weight:600}
+    @media(max-width:760px){.wrap{padding:0 20px}.nav-links{display:none}.post-layout{grid-template-columns:1fr;gap:13px}.aside{padding:0}.aside-card{padding:17px}.intro{padding:42px 0 25px}.intro h1{letter-spacing:-2px}.form-card{padding:21px}.fields{grid-template-columns:1fr;gap:15px}.field.full{grid-column:auto}.form-actions{align-items:flex-start;flex-direction:column}.footer-inner{gap:8px;flex-direction:column}}
+    .auth-required{max-width:690px;margin:0 auto 25px;padding:20px 22px;background:#fff;border:1px solid var(--line);border-radius:10px;line-height:1.6;color:#657188;font-size:13px}.auth-required strong{color:var(--ink)}.auth-required a{color:var(--green);font-weight:700}.post-layout[hidden]{display:none}
+  </style>
+</head>
+<body>
+  <header><div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="Goodwork home"><span class="brand-mark">g.</span>goodwork</a>
+    <nav class="nav-links" aria-label="Main navigation"><a href="index.html#jobs">Find a job</a><a href="index.html#jobs">Companies</a><a href="index.html#about">Career advice</a></nav>
+    <div class="nav-right"><a class="post-link" href="index.html">Back to jobs&nbsp; ↗</a></div>
+  </div></header>
+  <main class="wrap">
+    <section class="intro"><a class="back" href="index.html">←&nbsp; Back to Goodwork</a><div class="eyebrow">For thoughtful teams</div><h1>Meet your next great hire.</h1><p>Tell people what makes this role worth doing. Share the details, and help the right person picture themselves on your team.</p></section>
+    <div class="auth-required" id="auth-required" hidden><strong>Employer account required.</strong> Sign in or <a href="signin.html?next=post-job.html&mode=signup">create a free account</a> to post an opportunity.</div>
+    <div class="post-layout" id="post-layout" hidden>
+      <form class="form-card" id="job-form">
+        <section class="form-section"><h2>Company details</h2><p class="section-hint">Who is hiring for this opportunity?</p>
+          <div class="fields">
+            <div class="field"><label for="company">Company name <span class="required">*</span></label><input id="company" name="company" required maxlength="100" placeholder="e.g. Northstar Studio"></div>
+            <div class="field"><label for="contact">Work email <span class="required">*</span></label><input id="contact" name="contact" type="email" required placeholder="you@company.com"></div>
+            <div class="field full"><label for="website">Company website</label><input id="website" name="website" type="url" placeholder="https://yourcompany.com"></div>
+          </div>
+        </section>
+        <section class="form-section"><h2>About the role</h2><p class="section-hint">Set expectations clearly so candidates know what to expect.</p>
+          <div class="fields">
+            <div class="field full"><label for="title">Job title <span class="required">*</span></label><input id="title" name="title" required maxlength="120" placeholder="e.g. Product Designer"></div>
+            <div class="field"><label for="location">Location <span class="required">*</span></label><input id="location" name="location" required maxlength="100" placeholder="City, region, or anywhere"></div>
+            <div class="field"><label for="workplace">Workplace <span class="required">*</span></label><select id="workplace" name="workplace" required><option value="">Choose one</option><option>Remote</option><option>Hybrid</option><option>On-site</option></select></div>
+            <div class="field"><label for="type">Employment type <span class="required">*</span></label><select id="type" name="type" required><option value="">Choose one</option><option>Full-time</option><option>Part-time</option><option>Contract</option><option>Internship</option></select></div>
+            <div class="field"><label for="level">Experience level</label><select id="level" name="level"><option value="">Choose one</option><option>Entry level</option><option>Mid level</option><option>Senior level</option><option>Lead / Manager</option></select></div>
+            <div class="field full"><label>Salary range (NGN)</label><div class="salary-fields"><input name="salary-min" type="number" min="0" placeholder="Minimum"><input name="salary-max" type="number" min="0" placeholder="Maximum"></div><small>Amounts appear in Nigerian naira (₦). Mention whether the pay is annual, monthly, or hourly in the description.</small></div>
+            <div class="field full"><label for="description">Role description <span class="required">*</span></label><textarea id="description" name="description" required minlength="40" maxlength="5000" placeholder="What will this person work on? What will success look like in the first few months? What makes your team a good place to do this work?"></textarea><small>At least 40 characters. Share the responsibilities, expectations, and benefits.</small></div>
+          </div>
+        </section>
+        <section class="form-section"><h2>How to apply</h2><p class="section-hint">Tell candidates where their application should go.</p>
+          <div class="fields"><div class="field full"><label for="apply">Application link <span class="required">*</span></label><input id="apply" name="apply" type="url" required placeholder="https://yourcompany.com/careers/role"><small>Link to your application form or careers page.</small></div></div>
+        </section>
+        <div class="form-actions"><button class="submit-btn" type="submit">Preview job post&nbsp; →</button><span class="terms">By continuing, you agree to review your post before it goes live.</span></div>
+        <div class="notice" id="notice" role="status"></div>
+      </form>
+      <aside class="aside"><div class="aside-card"><h2>A good post goes a long way</h2><ul><li>Use a clear title people will search for.</li><li>Share the salary range and working arrangement.</li><li>Describe the actual work, not just the ideal candidate.</li><li>Explain your hiring process and timeline.</li></ul></div><p class="help">Questions about posting? <a href="mailto:hello@goodwork.example">Get in touch</a>.</p></aside>
+    </div>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© 2025 Goodwork. Work can be better.</span><span>Made for people, <b>by people.</b></span></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-client.js"></script>
+  <script>
+    async function showEmployerForm(){const{data:{session}}=await window.goodworkSupabase.auth.getSession();document.querySelector('#auth-required').hidden=!!session;document.querySelector('#post-layout').hidden=!session}
+    showEmployerForm();
+    document.querySelector('#job-form').addEventListener('submit', async event => {
+      event.preventDefault();
+      const form = event.currentTarget;
+      if (!form.reportValidity()) return;
+      const button = form.querySelector('.submit-btn');
+      const notice = document.querySelector('#notice');
+      const value = name => form.elements[name].value.trim();
+      button.disabled = true;
+      button.textContent = 'Sending…';
+      try {
+        const { error } = await window.goodworkSupabase.from('jobs').insert({
+          company: value('company'), contact_email: value('contact'),
+          website: value('website') || null, title: value('title'),
+          location: value('location'), workplace: value('workplace'),
+          employment_type: value('type'), experience_level: value('level') || null,
+          salary_min: value('salary-min') ? Number(value('salary-min')) : null,
+          salary_max: value('salary-max') ? Number(value('salary-max')) : null,
+          description: value('description'), application_url: value('apply'),
+          status: 'pending'
+        });
+        if (error) throw error;
+        notice.textContent = 'Your job post was submitted for review. It will appear on the job board after approval.';
+        notice.classList.add('show');
+        form.reset();
+      } catch (error) {
+        notice.textContent = 'We couldn’t submit your job post. Please check your connection and try again.';
+        notice.classList.add('show');
+        console.error('Could not submit job:', error);
+      } finally {
+        button.disabled = false;
+        button.innerHTML = 'Preview job post&nbsp; →';
+      }
+      notice.scrollIntoView({behavior:'smooth',block:'nearest'});
+    });
+  </script>
+</body>
+</html>
